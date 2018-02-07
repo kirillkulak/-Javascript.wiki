@@ -1,0 +1,17 @@
+Welcome to the -Javascript wiki!
+<!DOCTYPE html>								
+<html>
+<head>
+<!-- область заголовка HTML - это комментарий в стандарте HTML -->
+</HEAD>
+<body>
+<!-- область тела документа HTML -->
+<script>
+//пример встраивания javascript в тело документа
+/*использован метод Write для вывода на страницу результата выполнения
+функции Date() - возвращение текущего даты/времени
+*/
+document.write(Date());
+</script>
+</body>
+</html> 
